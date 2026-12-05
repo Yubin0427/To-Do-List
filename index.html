@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>To-Do List</title>
+</head>
+<body>
+    <div class="static">
+        <h1>To-Do List</h1>
+    </div>
+
+    <label for="name">  <j>Name:</j> </label>
+    <input type="text" id="name" name="name">
+    <br>
+    <label><b>Gender:</b></label>
+    <input type="radio" id="male" name="gender" value="male">
+    <label for="male"> <k style="color:red">Male</k> </label>
+    <input type="radio" id="'female" name="gender" value="Females">
+    <label for="females"><l style="color:blue"> Female</l></label>
+    <br>
+    <label for="country">   Country    </label>
+    <select id="country">name ="country"
+        <option value="usa">USA</option>
+        <option value="canada">Canada</option>
+        <option value="China">China</option>
+    </select>
+    <br>
+
+    <div class="box2">
+        <label for="Game Time"> Game Time </label>
+        <select id="Game Time"> name = "Game Time"
+            <option value="16:00 - 18:00">16:00 - 18:00</option>
+            <option value="17:00 - 19:00">17:00 - 19:00</option>
+            <option value="18:00 - 20:00">18:00 - 20:00</option>
+            <option value="19:00 - 21:00">19:00 - 21:00</option>
+            <option value="20:00 - 22:00">20:00 - 22:00</option>
+        </select>
+        <br>
+        <br>
+        <label for="Study Time"> Study Time</label>
+        <select id="Study Time">name = Study Time 
+            <option value="16:00 - 18:00">16:00 - 18:00</option>
+            <option value="17:00 - 19:00">17:00 - 19:00</option>
+            <option value="18:00 - 20:00">18:00 - 20:00</option>
+            <option value="19:00 - 21:00">19:00 - 21:00</option>
+            <option value="20:00 - 22:00">20:00 - 22:00</option>
+        </select>
+        <br>
+        <br>
+        <label for="Sleep Time">Sleep Time</label>
+        <select id="Sleep Time">
+            <option value="22:00">22:00</option>
+            <option value="22:30">22:30</option>
+            <option value="23:00">23:00</option>
+            <option value="23:30">23:30</option>
+            <option value="00:00">00:00</option>
+        </select>
+    </div>
+
+    <div class="box2">
+        <label for="What Game do you want to play">What Games do you want to play</label>
+        <select id="What Games do you want to play:">
+            <option value="CS2">CS2</option>
+            <option value="GTA6">GTA6</option>
+            <option value="FIFA 27">FIFA 27</option>
+        </select>
+
+    </div>
+
+    <label for="password"><q>password:</q></label>
+    <input type="password" id="password" name="password">
+
+    <h2 id="myHeading">Buy Armour</h2>
+    <button onclick="changeText()">Click</button>
+
+    <h2 id="myHeading2">Buy Gun</h2>
+    <button onclick="changeText2()">Click</button>
+
+    <h2 id="myHeading3">All Task Chack</h2>
+    <button onclick="changeText3()">Click</button>
+
+
+    <div class="gun-box">
+        <img src="AK-47.jpeg" alt="AK-47" style="max-width: 20%;">
+    </div>
+    
+
+    <dic class="body"></dic>
+    <script src="script.js"></script>
+</body>
+</html>

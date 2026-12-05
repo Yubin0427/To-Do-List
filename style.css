@@ -1,0 +1,52 @@
+.static{
+    position:static
+}
+
+.rotate{
+    transform: rotate(180deg);
+}
+
+body{
+    background-image:url(Mario.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+.button{
+    padding: 80px 95px;
+    color: white;
+    transition: transform 0.3s ease-in-out;
+}
+
+.button:active{
+    transform: scale(1.1);
+}
+
+.box{
+    width: 100px;
+    height: 100px;
+    transition: transform 1s ease-in-out;
+}
+
+.box:hover{
+    transform: rotate(540deg);
+}
+
+.box2{
+    width: 200px;
+    height: 100px;
+    padding: 20px;
+    border: 2px solid black;
+    margin: 10px;
+    clear: both;
+}
+
+/*.gun-box{
+   transform: translate(1000px,-20px); 
+
+    display: flex;
+    justify-content: right;
+    align-items: right;
+    float: right;
+*/
